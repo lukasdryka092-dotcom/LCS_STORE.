@@ -54,8 +54,8 @@ local SaveManager = loadstring(game:HttpGet("https://raw.githubusercontent.com/d
 local InterfaceManager = loadstring(game:HttpGet("https://raw.githubusercontent.com/dawid-scripts/Fluent/master/Addons/InterfaceManager.lua"))()
 
 local Window = Fluent:CreateWindow({
-     Title = "N1 Hub",
-     SubTitle = "by dawid",
+     Title = "LCS Hub",
+     SubTitle = "lucas_2522384",
      TabWidth = 130,
      Size = UDim2.fromOffset(500, 320),
      Acrylic = false,                        -- The blur may be detectable, setting this to false disables blur entirely
